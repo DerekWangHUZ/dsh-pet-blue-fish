@@ -16,7 +16,7 @@
   
   **专为 DeepSeek Harness (DSH) Codex Pet 打造的高清拟人桌面伴侣**
 
-  [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+  [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
   [![Protocol: Codex Pet v2](https://img.shields.io/badge/Protocol-Codex_Pet_v2-blue.svg)](https://github.com/MichengAI/dsh-codex-pet)
   [![Origin: 蓝色大肥鱼档案馆](https://img.shields.io/badge/Character-blue--fish--archive-1E5BF8.svg)](https://github.com/EDMOK/blue-fish-archive)
 </div>
@@ -60,14 +60,14 @@
 
 **Windows PowerShell:**
 ```powershell
-git clone https://gitlab.com/DerekWangHUZ/dsh-pet-blue-fish.git
+git clone https://github.com/DerekWangHUZ/dsh-pet-blue-fish.git
 cd dsh-pet-blue-fish
 .\install.ps1
 ```
 
 **Linux / macOS:**
 ```bash
-git clone https://gitlab.com/DerekWangHUZ/dsh-pet-blue-fish.git
+git clone https://github.com/DerekWangHUZ/dsh-pet-blue-fish.git
 cd dsh-pet-blue-fish
 chmod +x install.sh
 ./install.sh
@@ -117,4 +117,4 @@ chmod +x install.sh
 - **蓝色大肥鱼档案馆**：EDMOK · [GitHub](https://github.com/EDMOK/blue-fish-archive)
 - **DSH Codex Pet 宿主项目**：MichengAI · [GitHub](https://github.com/MichengAI/dsh-codex-pet)
 
-本项目依据 **[CC BY-NC-SA 4.0](LICENSE)** 协议开源：非商业使用、二创遵循相同协议。
+本项目自有代码使用 **[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)**。角色形象、上游项目及其他第三方内容的权利与适用条款见 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)。
